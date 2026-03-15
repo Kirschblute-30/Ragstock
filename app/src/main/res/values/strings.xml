@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RagStock</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_receive">Receive</string>
+    <string name="nav_sales">Sales</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_order_history">History</string>
+    <string name="title_order_history">Order History</string>
+    <string name="search_hint">Search transactions...</string>
+</resources>

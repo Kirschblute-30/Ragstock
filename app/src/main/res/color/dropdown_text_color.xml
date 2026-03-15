@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The color when the view is focused and not empty -->
+    <item android:state_focused="true" android:state_empty="false" android:color="@color/text_primary"/>
+    <!-- The color when the view is not focused and not empty -->
+    <item android:state_focused="false" android:state_empty="false" android:color="@color/text_primary"/>
+    <!-- The default hint color -->
+    <item android:color="@color/text_secondary"/>
+</selector>

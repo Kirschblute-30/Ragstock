@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#1570EF</color>
+    <color name="primary_light">#D1E9FF</color>
+    <color name="success">#039855</color>
+    <color name="success_light">#D1FADF</color>
+    <color name="warning">#F79009</color>
+    <color name="warning_light">#FEF0C7</color>
+    <color name="info">#5BC0DE</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="text_primary">#101828</color>
+    <color name="text_secondary">#667085</color>
+    <color name="border">#EAECF0</color>
+
+    <!-- Card Background -->
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Quick Actions -->
+    <color name="qa_sale">#D1E9FF</color>
+    <color name="qa_sale_icon">#1570EF</color>
+    <color name="qa_stock">#D1FADF</color>
+    <color name="qa_stock_icon">#039855</color>
+    <color name="qa_products">#FEF0C7</color>
+    <color name="qa_products_icon">#F79009</color>
+    <color name="qa_reports">#E0E0E0</color>
+    <color name="qa_reports_icon">#667085</color>
+
+    <!-- New Colors -->
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorPrimary">#1570EF</color>
+    <color name="textColorPrimary">#101828</color>
+    <color name="textColorSecondary">#667085</color>
+    <color name="stockInText">#039855</color>
+    <color name="salesText">#1570EF</color>
+    <color name="adjustsText">#F79009</color>
+</resources>

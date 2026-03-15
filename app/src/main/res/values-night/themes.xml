@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.InventoryDashboard" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        
+        <!-- Set the default dialog theme -->
+        <item name="materialAlertDialogTheme">@style/App.MaterialAlertDialog</item>
+    </style>
+</resources>
